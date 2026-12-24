@@ -4,11 +4,11 @@ cask "vix-gpui" do
   arch arm: "aarch64", intel: "x86_64"
   asset = on_system_conditional macos: "universal-apple-darwin.app.zip", linux: "#{arch}.AppImage"
 
-  version "3.1.0"
-  sha256 arm:          "ab2709802a1432a43d5016039621c53563209b093446a5db304850bbea72d295",
-         intel:        "ab2709802a1432a43d5016039621c53563209b093446a5db304850bbea72d295",
-         arm64_linux:  "b3e2e02561c363467ddafd23c208d5a32816718716e879e574ee7824373e442a",
-         x86_64_linux: "020f5f09b7be98625c5a8327565dd38e0cbc10b734c701afad47e2f788ff7169"
+  version "3.5.0"
+  sha256 arm:          "6575fc3783987532cd857793b62d5dbc6bc96dba9b354a1e7f67af6e9a4e46e4",
+         intel:        "6575fc3783987532cd857793b62d5dbc6bc96dba9b354a1e7f67af6e9a4e46e4",
+         arm64_linux:  "6f90552902c5e8a8bc40095cfa620e4d5acca3687a19c6ed400f9977e0b38dc6",
+         x86_64_linux: "5cf725f55af0a68550fc48af9288115d41ec17f476ba06546fba53694d7d060e"
 
   on_macos do
     depends_on macos: :big_sur

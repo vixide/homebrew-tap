@@ -1,25 +1,25 @@
 class Vix < Formula
   desc "Vix IDE: a visual integrated development environment that is TUI, friendly, featureful, high-speed, and high-security."
   homepage "https://vixide.github.io/"
-  version "3.1.0"
+  version "3.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/vixide/vix/releases/download/3.1.0/vix-tui-aarch64-apple-darwin.tar.xz"
-      sha256 "b7e5e3bf3c311dcedfc6f123f6c8da2881067bad5323ec3cde0769866ede83fd"
+      url "https://github.com/vixide/vix/releases/download/3.5.0/vix-tui-aarch64-apple-darwin.tar.xz"
+      sha256 "d12b6168638164b90b0afe4d801c3667ee8d73bb59358a18d8ec16b074b105d6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vixide/vix/releases/download/3.1.0/vix-tui-x86_64-apple-darwin.tar.xz"
-      sha256 "ff703e30a5fc0418b153b6bfaed5e044cb42c99bd4cc2f096203c8b9e23d2f80"
+      url "https://github.com/vixide/vix/releases/download/3.5.0/vix-tui-x86_64-apple-darwin.tar.xz"
+      sha256 "6583d2f5503f49985b7573b62d29ff7d2c02c0a9702bd8f931ddf10c0331aa48"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/vixide/vix/releases/download/3.1.0/vix-tui-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "6f2d0836f7b7460b6a67ac5e25a8870d8bb8ee3d183f7f1bbbd7267dd87cd95c"
+      url "https://github.com/vixide/vix/releases/download/3.5.0/vix-tui-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "bcad2c1b2b4e742c7665b6e0d6b2d7003bf69845ca1e3a7a27ae7a235f22f8fb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vixide/vix/releases/download/3.1.0/vix-tui-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "4ed3e7a5e77ce1457970690c43c6d09dccf9560618c81bd38039b98e21f7185c"
+      url "https://github.com/vixide/vix/releases/download/3.5.0/vix-tui-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "9b1b9755d3757a95be8dd627969bc659ca33c8c77d83d6710e887cbfa41b0b7a"
     end
   end
   license any_of: ["Apache-2.0", "BSD-3-Clause", "MIT", "GPL-3.0-only"]
