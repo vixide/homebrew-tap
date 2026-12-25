@@ -4,11 +4,11 @@ cask "vix-egui" do
   arch arm: "aarch64", intel: "x86_64"
   asset = on_system_conditional macos: "universal-apple-darwin.app.zip", linux: "#{arch}.AppImage"
 
-  version "3.5.0"
-  sha256 arm:          "e5a2ca5f38ae26977db085b667e75b0fc902ffda4acf90ec7ee2b22445498769",
-         intel:        "e5a2ca5f38ae26977db085b667e75b0fc902ffda4acf90ec7ee2b22445498769",
-         arm64_linux:  "faa6675fb56ae91c94ef0d79f74766789bccb9a868a44c2ed6cd4f9ffeebbde3",
-         x86_64_linux: "b7cb178671b1d7acad3639a0d406e775a52681f764d8a705666035c9900bf9a4"
+  version "3.5.1"
+  sha256 arm:          "9ec3883121e531ff0cb00d3bdc556e4549343510a2fc1f3f580273131dbd3fcc",
+         intel:        "9ec3883121e531ff0cb00d3bdc556e4549343510a2fc1f3f580273131dbd3fcc",
+         arm64_linux:  "20bd1dbb933468d5ee5933c10be8d7a6b052014b2218b7742e01d0e8ea72de2b",
+         x86_64_linux: "abd51c4b512f6652f559c7542a056d22652a428248f29dddaa2f598f8c738cbf"
 
   on_macos do
     depends_on macos: :big_sur

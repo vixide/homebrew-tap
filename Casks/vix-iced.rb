@@ -4,11 +4,11 @@ cask "vix-iced" do
   arch arm: "aarch64", intel: "x86_64"
   asset = on_system_conditional macos: "universal-apple-darwin.app.zip", linux: "#{arch}.AppImage"
 
-  version "3.5.0"
-  sha256 arm:          "294e09d4433d0b52aeb71e552f2e38fb9961574403217f2d14637884c2bec8ec",
-         intel:        "294e09d4433d0b52aeb71e552f2e38fb9961574403217f2d14637884c2bec8ec",
-         arm64_linux:  "95be29684a1727f85bec925994f8dd9602aff1c057d2aa205fd482b833951737",
-         x86_64_linux: "f5554bf0aa33a127287a9794bdb4d11b545dd09f5149d3d8dad9080e6ac5dd85"
+  version "3.5.1"
+  sha256 arm:          "c5dc9fade7676204c59c32508c45df1241dffccd13b0d25e9e727265fdb942a3",
+         intel:        "c5dc9fade7676204c59c32508c45df1241dffccd13b0d25e9e727265fdb942a3",
+         arm64_linux:  "f13c2a3a9c23f8d62fbb81397a8d1712206f30692b548f8d9978fad3cf0211d1",
+         x86_64_linux: "0d45c69b6c0255f4e172c217e410a1d260b7efb17261966dc419069fb19c7e8f"
 
   on_macos do
     depends_on macos: :big_sur

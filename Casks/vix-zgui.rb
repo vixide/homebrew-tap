@@ -4,10 +4,10 @@ cask "vix-zgui" do
   arch arm: "aarch64", intel: "x86_64"
   asset = on_system_conditional macos: "aarch64-apple-darwin.app.zip", linux: "#{arch}.AppImage"
 
-  version "3.5.0"
-  sha256 arm:          "aa32beafdda46b6cb25cfcafb9690ee7a93bdc7744e79b5593e0b6315ded82f0",
-         arm64_linux:  "c9ca14afad56e7bad2e7d4d0094c63ffb7e43e91329fb9e99dd55efec1a6dcc1",
-         x86_64_linux: "7d99c6ede57d39086360dd68f50a6ad6aa9609ec5fc5dffb2de0498430410cdd"
+  version "3.5.1"
+  sha256 arm:          "045f64f877ed17ea748582551fc28309c96220ca6a8717307d4c6b21705db885",
+         arm64_linux:  "8f5a15007d7070ddc5c70e80ac1c1eca7f7b15cf86a4aa29cddecdb1d61d988a",
+         x86_64_linux: "76e3a68ea19b250630ab7fea85f551a94e5e42cdfcf57b707b2ea7c82a828c55"
 
   on_macos do
     depends_on arch: :arm64

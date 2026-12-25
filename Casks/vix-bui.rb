@@ -4,10 +4,10 @@ cask "vix-bui" do
   arch arm: "aarch64", intel: "x86_64"
   asset = on_system_conditional macos: "aarch64-apple-darwin.app.zip", linux: "#{arch}.AppImage"
 
-  version "3.5.0"
-  sha256 arm:          "25d36757857e20e45f02585c7f22c2e51048cfc15f0249041d343683681397b8",
-         arm64_linux:  "73d3deff13b128f451d44520ac1fcf6a20d823ebd625aa41067a7d86b61566bc",
-         x86_64_linux: "cd84774351949c76d2d67fb2e9bfa401f7d207d311136842d4bca46d9f999128"
+  version "3.5.1"
+  sha256 arm:          "5413dbf2635d0344e3eb788235d60a4848cc9ecadfcf0bb4236fbe7ff8364140",
+         arm64_linux:  "4c027ba50991b2408eed5f494a496228bacdf00a82857611fc13fca2247a81b9",
+         x86_64_linux: "5920bd62dc4bafc923068713a475a7feb8d544cc82e24ca491bffb527788be38"
 
   on_macos do
     depends_on arch: :arm64

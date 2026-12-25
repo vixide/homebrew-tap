@@ -4,11 +4,11 @@ cask "vix-slint" do
   arch arm: "aarch64", intel: "x86_64"
   asset = on_system_conditional macos: "universal-apple-darwin.app.zip", linux: "#{arch}.AppImage"
 
-  version "3.5.0"
-  sha256 arm:          "9b3471192ae28b2afd02245730c722d35dcfbfc24376028806edcd7a54f57417",
-         intel:        "9b3471192ae28b2afd02245730c722d35dcfbfc24376028806edcd7a54f57417",
-         arm64_linux:  "a5193026a5b1d6516fee31b6be821ef4c7651c175308a172236d93406d1cf085",
-         x86_64_linux: "f43c1956096a3420da5ca5c7a7ff28820683816bb69050468618e8526c56374f"
+  version "3.5.1"
+  sha256 arm:          "436a97b4ad88e28c855c5869f547bdb458308a72b1d4a1eadd1ff385a56e8c86",
+         intel:        "436a97b4ad88e28c855c5869f547bdb458308a72b1d4a1eadd1ff385a56e8c86",
+         arm64_linux:  "03ef66ff5a26030faa3fbceca82057e1bf5293e2ef0eb88170ebcecb4fe1d3aa",
+         x86_64_linux: "e57550ae1f824639e25fcb7a41327ffe246f4fcbb2b3e84c04b2785d3458e610"
 
   on_macos do
     depends_on macos: :big_sur
